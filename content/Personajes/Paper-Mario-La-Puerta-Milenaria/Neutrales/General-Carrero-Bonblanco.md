@@ -21,8 +21,8 @@ Al llegar a Bomburgo en busca del modo de viajar a la Luna, Rangu y Eric bautiza
 
 * **Ideología y misión del cañón:** Según su relato improvisado, el general fue quien comenzó a explotar el Gran Cañón como medio de transporte tras la retirada del régimen, pero cayó en una grave depresión al ser despedido y desapareció con la llave. Para reactivar el cañón, aseguran que hacen falta «valores cristianos fundamentales» y «permiso de Dios».
 * **Pionero espacial:** Bromean con que el propio Carrero Blanco fue «el primero en probar el Gran Cañón».
-* **Pureza estética:** Rangu lo describe como un Bob-omb de color blanco —«el color elegido por nuestro Dios»— y destaca su elegante bigote, superior al de [[Mario (El Gran González)|Mario]].
-* **La persecución de relleno:** Durante el [[Episodio 014 de Paper Mario|episodio 14]], el general obliga a Mario y compañía a recorrer medio mundo durante casi 50 minutos porque siempre acaba de marcharse justo antes de que lleguen, hasta que finalmente lo encuentran durmiendo de vuelta en Bomburgo.
+* **Pureza estética:** Rangu lo describe como un Bob-omb de color blanco —«el color elegido por nuestro Dios»— y destaca su elegante bigote, superior al de [[Mario-El-Gran-Gonzalez|Mario]].
+* **La persecución de relleno:** Durante el episodio 14, el general obliga a Mario y compañía a recorrer medio mundo durante casi 50 minutos porque siempre acaba de marcharse justo antes de que lleguen, hasta que finalmente lo encuentran durmiendo de vuelta en Bomburgo.
 
 ## Frases o momentos icónicos
 
@@ -40,7 +40,7 @@ Al llegar a Bomburgo en busca del modo de viajar a la Luna, Rangu y Eric bautiza
 
 ## Relaciones y conexiones
 
-* [[Mario (El Gran González)|Mario]]: A quien ayuda finalmente a dispararse hacia la Luna tras despertar en Bomburgo.
+* [[Mario-El-Gran-Gonzalez|Mario]]: A quien ayuda finalmente a dispararse hacia la Luna tras despertar en Bomburgo.
 * [[Bombard]]: Compañero Bob-omb del equipo al que los comentaristas también atribuyen bromas relacionadas con bombas y conflictos.
 * [[Paper Mario La Puerta Milenaria]]: Serie en la que aparece (Episodios 013 y 014).
-* [[Arriba España]]: Expresión y chiste recurrente asociado a este arco.
+* **Arriba España:** Expresión y chiste recurrente asociado a este arco.

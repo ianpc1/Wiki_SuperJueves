@@ -9,7 +9,7 @@ aliases:
   - Scoops
 ---
 
-**Koops** es un Koopa tímido de Villa Verde con sudadera y una tirita en la nariz que se une al equipo en *[[Paper Mario La Puerta Milenaria]]* para volverse más fuerte y rescatar a su padre. En el lore del [[SuperJueves]], [[RanguGamer]] y [[EricRod|Eric]] lo convirtieron en un ser físicamente mutilado, con daño cerebral por culpa de su tirita y sometido al abuso constante de [[Mario (El Gran González)|Mario]].
+**Koops** es un Koopa tímido de Villa Verde con sudadera y una tirita en la nariz que se une al equipo en *[[Paper Mario La Puerta Milenaria]]* para volverse más fuerte y rescatar a su padre. En el lore del [[SuperJueves]], [[RanguGamer]] y [[EricRod|Eric]] lo convirtieron en un ser físicamente mutilado, con daño cerebral por culpa de su tirita y sometido al abuso constante de [[Mario-El-Gran-Gonzalez|Mario]].
 
 ## Lore del SuperJueves
 
@@ -35,6 +35,6 @@ aliases:
 
 ## Relaciones y conexiones
 
-* [[Mario (El Gran González)|Mario]]: Su líder abusivo, quien lo usa como herramienta para interruptores y lo golpea.
+* [[Mario-El-Gran-Gonzalez|Mario]]: Su líder abusivo, quien lo usa como herramienta para interruptores y lo golpea.
 * [[Cupatricia]]: Su novia que lo espera en Villa Verde.
 * [[Paper Mario La Puerta Milenaria]]: Serie en la que aparece.

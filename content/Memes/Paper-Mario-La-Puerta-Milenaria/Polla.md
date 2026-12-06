@@ -33,5 +33,4 @@ El gag comenzó a gestarse en el episodio 002 y se consolidó en el episodio 003
 
 ## Véase también
 * [[Luigi]]
-* [[Coincide|¡Coincide!]]
 * [[EricRod]]

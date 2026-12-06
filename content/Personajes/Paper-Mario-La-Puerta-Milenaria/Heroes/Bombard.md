@@ -10,7 +10,7 @@ aliases:
   - Bomba americana
 ---
 
-**Bombard** (conocido en inglés como *Bobbery*) es un veterano marinero Bob-omb con gorro de capitán, bigote blanco y parche en el ojo que se une al grupo durante el arco de Isla Trópico en *[[Paper Mario La Puerta Milenaria]]*. En el lore del [[SuperJueves]], [[RanguGamer]] y [[EricRod|Eric]] lo reimaginaron como un viudo resentido, enfermo de hipertensión y con una inquietante obsesión fetichista por las manos de [[Mario (El Gran González)|Mario]].
+**Bombard** (conocido en inglés como *Bobbery*) es un veterano marinero Bob-omb con gorro de capitán, bigote blanco y parche en el ojo que se une al grupo durante el arco de Isla Trópico en *[[Paper Mario La Puerta Milenaria]]*. En el lore del [[SuperJueves]], [[RanguGamer]] y [[EricRod|Eric]] lo reimaginaron como un viudo resentido, enfermo de hipertensión y con una inquietante obsesión fetichista por las manos de [[Mario-El-Gran-Gonzalez|Mario]].
 
 ## Lore del SuperJueves
 
@@ -35,7 +35,7 @@ aliases:
 
 ## Relaciones y conexiones
 
-* [[Mario (El Gran González)|Mario]]: Objeto de su obsesión por sus manos y guantes; también su capitán en la expedición a Isla Trópico.
+* [[Mario-El-Gran-Gonzalez|Mario]]: Objeto de su obsesión por sus manos y guantes; también su capitán en la expedición a Isla Trópico.
 * [[Bombardette]]: Su difunta esposa, cuya muerte y carta póstuma originan gran parte de su trasfondo oscuro.
 * [[General Carrero Bonblanco]]: Otro Bob-omb de la serie con el que comparte bromas sobre explosivos.
 * [[Paper Mario La Puerta Milenaria]]: Serie en la que aparece.

@@ -10,7 +10,7 @@ aliases:
   - Cofre negro
 ---
 
-**Traumatizada Ana** es el nombre que adquirió en el lore del [[SuperJueves]] el espíritu (o conjunto de espíritus) encerrado en los cofres negros de *[[Paper Mario La Puerta Milenaria]]*, encargado de otorgar a [[Mario (El Gran González)|Mario]] las «maldiciones» de papel. Lo que en el juego original es una simple mecánica de transformación pasó a ser uno de los personajes más queridos por [[RanguGamer]] y [[EricRod|Eric]].
+**Traumatizada Ana** es el nombre que adquirió en el lore del [[SuperJueves]] el espíritu (o conjunto de espíritus) encerrado en los cofres negros de *[[Paper Mario La Puerta Milenaria]]*, encargado de otorgar a [[Mario-El-Gran-Gonzalez|Mario]] las «maldiciones» de papel. Lo que en el juego original es una simple mecánica de transformación pasó a ser uno de los personajes más queridos por [[RanguGamer]] y [[EricRod|Eric]].
 
 > [!warning]
 > Este artículo recoge humor negro e improvisaciones sobre agresiones sexuales surgidas durante las retransmisiones en directo.
@@ -38,6 +38,6 @@ aliases:
 
 ## Relaciones y conexiones
 
-* [[Mario (El Gran González)|Mario]]: Su «víctima» de las maldiciones de papel y con quien protagoniza los chistes de «enrollarse».
+* [[Mario-El-Gran-Gonzalez|Mario]]: Su «víctima» de las maldiciones de papel y con quien protagoniza los chistes de «enrollarse».
 * [[Hander]]: Término de control en pantalla confundido recurrentemente con el nombre del espíritu.
 * [[Paper Mario La Puerta Milenaria]]: Serie en la que aparece (Episodios 003, 008, 011, 012, 013, 019 y 022).

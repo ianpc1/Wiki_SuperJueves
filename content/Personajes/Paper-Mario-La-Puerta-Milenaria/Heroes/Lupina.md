@@ -10,7 +10,7 @@ aliases:
   - El pechocito
 ---
 
-**Lupina** (conocida en inglés como *Ms. Mowz*) es una ladrona opcional que se une al grupo en *[[Paper Mario La Puerta Milenaria]]* tras completar su misión secundaria. En el lore del [[SuperJueves]], [[RanguGamer]] y [[EricRod|Eric]] la trataron como un personaje secundario olvidado hasta su reclutamiento tardío, desarrollándole una personalidad de artista de cabaret obsesionada con el contacto físico con [[Mario (El Gran González)|Mario]].
+**Lupina** (conocida en inglés como *Ms. Mowz*) es una ladrona opcional que se une al grupo en *[[Paper Mario La Puerta Milenaria]]* tras completar su misión secundaria. En el lore del [[SuperJueves]], [[RanguGamer]] y [[EricRod|Eric]] la trataron como un personaje secundario olvidado hasta su reclutamiento tardío, desarrollándole una personalidad de artista de cabaret obsesionada con el contacto físico con [[Mario-El-Gran-Gonzalez|Mario]].
 
 > [!warning]
 > Este artículo recoge chistes subidos de tono y humor sexual improvisado durante las retransmisiones en directo.
@@ -36,6 +36,6 @@ aliases:
 
 ## Relaciones y conexiones
 
-* [[Mario (El Gran González)|Mario]]: Su «querido Mostachín», con quien mantiene una dinámica de coqueteo y bromas sexuales hasta la despedida final.
+* [[Mario-El-Gran-Gonzalez|Mario]]: Su «querido Mostachín», con quien mantiene una dinámica de coqueteo y bromas sexuales hasta la despedida final.
 * [[Paper Mario La Puerta Milenaria]]: Serie en la que aparece (Episodios 009, 010, 012, 013, 021 y 022).
 * [[Raper Mario y la Pulla Milenaria]]: Canción final donde es mencionada.
