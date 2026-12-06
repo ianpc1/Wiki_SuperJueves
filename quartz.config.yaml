@@ -149,6 +149,24 @@ plugins:
       priority: 50
   - source: "@quartz-community/graph"
     enabled: true
+    options:
+      localGraph:
+        showTags: false
+        depth: 1
+        repelForce: 0.7
+        linkDistance: 40
+        fontSize: 0.7
+        opacityScale: 1.2
+        focusOnHover: true
+      globalGraph:
+        showTags: false
+        repelForce: 0.9
+        centerForce: 0.2
+        linkDistance: 55
+        fontSize: 0.7
+        opacityScale: 1.5
+        focusOnHover: true
+        enableRadial: true
     layout:
       position: right
       priority: 10
