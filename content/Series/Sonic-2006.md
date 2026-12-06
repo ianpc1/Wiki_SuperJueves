@@ -1,41 +1,69 @@
 ---
-title: "Sonic the Hedgehog (2006)"
+title: Sonic 06
 tags:
   - serie
-  - superjueves
   - sonic-2006
-  - paper-mario-la-puerta-milenaria
+  - superjueves
 aliases:
+  - Sonic the Hedgehog (2006)
   - Sonic 06
   - Sonic O6
-  - Sonic 2006
 ---
 
-***Sonic the Hedgehog (2006)*** (habitualmente llamado **Sonic 06**) es la serie del [[SuperJueves]] anunciada por [[RanguGamer]] y [[EricRod|Eric]] como la sucesora directa de *[[Paper-Mario-La-Puerta-Milenaria|Paper Mario: La Puerta Milenaria]]* en 2020.
+> [!warning] Aviso de contenido
+> Esta ficha contiene *spoilers* de toda la serie y recoge chistes de humor negro y lenguaje vulgar propios de los directos de [[RanguGamer]] y [[EricRod|Eric]].
 
-> [!info]
-> Este artículo recoge únicamente los preparativos, bromas y menciones previas aparecidas en las transcripciones de *Paper Mario: La Puerta Milenaria*. El desarrollo propio de la serie queda pendiente de documentar con sus transcripciones correspondientes `[Por confirmar]`.
+**Sonic the Hedgehog (2006)** —conocido en la serie simplemente como **Sonic 06**— es un videojuego lanzado originalmente para conmemorar el 15.º aniversario de Sonic, célebre por haber salido inacabado para llegar a la campaña navideña. En el [[SuperJueves]], se convirtió en la gran serie sucesora de [[Paper-Mario-La-Puerta-Milenaria|Paper Mario: La Puerta Milenaria]], transformándose en un referente de comedia absurda gracias a sus *bugs*, sus interminables pantallas de carga y la creación de *lore* improvisado sobre sus personajes.
 
-## Preparativos y menciones previas en *Paper Mario*
-* **Promesa de larga duración:** La intención de jugar a *Sonic 06* tras terminar *Paper Mario* ya se comentaba desde el episodio 010 y se convirtió en un chiste recurrente cada vez que la serie sufría pausas de varios meses. En el episodio 015, Eric lamentaba tener el proyecto «ahí muerto de risa», y Rangu lo comparaba con «el buen vino» (aunque admitía que también podía «haber nacido muerto»).
-* **Cálculos de duración:** En el episodio 016, Eric consultó *HowLongToBeat* en directo para estimar cuánto tardarían en completarlo (*«¿How long to beat el Sonic 06? Son 16 horas»*), calculando con optimismo que, si *Paper Mario* duraba 30 horas y les llevó año y medio, con *Sonic 06* tardarían «menos de un año».
-* **Búsqueda del juego y versión sin parches:** En el episodio 014, Rangu preguntó si ya tenía copia del juego; Eric dijo que debía comprarlo antes de que subiera de precio y Rangu le advirtió: *«Acuérdate de no actualizarlo, tío»*. En el episodio 019, Eric pidió en directo si alguien quería venderle su copia de PS3, recordando Rangu que un fan se ofreció a venderles la consola entera con el juego incluido.
-* **Sistema de guardado y «alergia a los erizos»:** En el episodio 021, Rangu recordó a Eric que *Sonic 06* no guarda automáticamente tras cada misión o mundo y que, al perder las vidas, devuelve al jugador a la cinemática inicial. Eric reaccionó bromeando con que le daba «alergia el Sonic 06» y asegurando ser alérgico a los erizos tras haberse pinchado una vez con uno.
-* **El tinte rosa de Eric y transición final:** Al superar la meta de 500 suscripciones en el directo final de *Paper Mario* (Episodio 021), Eric se comprometió a teñirse el pelo de **rosa chillón** para el estreno de *Sonic 06* y confirmó la continuidad del formato: *«Seguiremos con la misma dinámica con Sonic 06. Lo que pasa es que no estará Mario y sus amigos. Estará Sonic y los suyos»*. También adelantaron que debían arreglar el audio entre ambos y preparar «una cosa un poquito rara» para la captura (Episodio 020).
+> [!info] Contexto técnico de la emisión
+> [[EricRod|Eric]] jugó el título en hardware original (**PlayStation 3**) utilizando dos capturadoras encadenadas una a la otra para poder emitirlo, tras haber tenido además un percance con **Seur** al intentar conseguir una segunda copia física del juego (intercambiada por error con unos fascículos de un **camión azul de Salvat**). La serie consta de 24 vídeos en total (22 episodios numerados, una segunda parte del episodio 19 subida aparte porque YouTube procesó mal el vídeo, y el episodio final *Amor y Odio*).
 
-## Frases o momentos icónicos
+## Estructura de la serie y campañas
 
-> [!quote]
-> "Si en los cuatro meses que quedan para hacer el año y medio nos lo pasamos... el Sonic 06 solo dura 15. Tardaremos menos de un año en pasárnoslo." — EricRod (Episodio 016)
+Al igual que el juego original, la serie se dividió según las distintas campañas de sus protagonistas, además de incluir episodios con circunstancias especiales:
 
-> [!quote]
-> "Si alguien que quiera venderse su Sonic 06 de Play 3, ahora es el momento. / Hubo un fan que me dijo que nos vendía su PlayStation 3 con el Sonic." — EricRod y RanguGamer (Episodio 019)
+1. **Campaña de [[Sonic]] (Episodios 1 al 9):** Comenzó con [[EricRod|Eric]] cumpliendo la promesa de teñirse el pelo de rosa (aunque para el estreno ya había perdido intensidad tras un mes preparando la configuración técnica). Terminó en el episodio 9 (*Tooodos Murieeerooonnn*) tras derrotar al **Egg Wyvern**, cerrando con una encuesta en el chat de Twitch para elegir la siguiente ruta entre [[Shadow]] y [[Silver]].
+   * *Episodio especial:* El episodio 8 fue titulado **Mini-Eggric 06** (*El Poder de Silver*).
+2. **Campaña de [[Shadow]] (Episodios 10 al 16):** Elegida por votación popular frente a Silver, exploró los viajes temporales junto a **Rouge** y [[Omega]], así como el origen del [[Dildo-Dragon|Dildo Dragón]] y el enfrentamiento contra [[Mephiles]].
+3. **Campaña de [[Silver]] (Episodios 17 al 22):** Protagonizada por el «YouTuber Definitivo» y su compañera [[Blaze]]. El episodio 19 se dividió en dos archivos debido a un fallo de procesamiento de vídeo en YouTube (*La Parte que se Ve Mal en Sonic 06 19 Porque YouTube No me Quiere*).
+4. **Historia Final (Finale: *Amor y Odio*):** Reunió a todos los personajes para revivir a [[Sonic]] tras ser asesinado por [[Mephiles]] y derrotar al jefe final, cerrando la serie con una mezcla agridulce de alivio y nostalgia.
 
-> [!quote]
-> "Y no vayáis tampoco muy lejos, que seguiremos con la misma dinámica con Sonic 06. Lo que pasa es que no estará Mario y sus amigos. Estará Sonic y los suyos." — EricRod (Episodio 021)
+## Lore del SuperJueves y chistes recurrentes
+
+A lo largo de las 24 entregas, [[RanguGamer]] y [[EricRod|Eric]] reinterpretaron por completo la narrativa del juego:
+
+* **El universo de los *youtubers*:** Casi todos los erizos y personajes principales fueron tratados como creadores de contenido, *youtubers* con códigos promocionales, *merchandising* cutre o chalets en **Andorra**, alcanzando su punto álgido con la trama de «el YouTuber y la menor» entre [[Sonic]] (o [[Silver]]) y la [[Princesa-Elise|Princesa Elise]].
+* **Pantallas de carga y física rota:** Las pantallas de carga constantes se convirtieron en el mayor enemigo de la serie, hasta el punto de advertir al chat que nadie hiciera un juego de beber con ellas porque «no pasan de este directo». A esto se sumaron físicas imposibles («la física es mi perra»), muros invisibles y enemigos mal colocados.
+* **[[Its-No-Use|It's No Use]]:** El grito de batalla de [[Silver]] durante su combate se convirtió en una muletilla constante para describir cualquier situación inútil o desesperante.
+* **El [[Dildo-Dragon|Dildo Dragón]]:** Nombre con el que bautizaron al Cetro de la Oscuridad utilizado para sellar a [[Mephiles]].
+* **El suicidio de [[Tails]] y la inexistencia de [[Blaze]]:** La inteligencia artificial aliada llevó a bromas recurrentes sobre la depresión y mortalidad de Tails («¡Mi mejor amigo murió!») y a la teoría canónica del *SuperJueves* de que [[Blaze]] nunca existió y era solo producto de la imaginación de [[Silver]].
+* **Conexión con *Paper Mario*:** Durante el episodio 9 bromearon con que [[Paper-Mario-La-Puerta-Milenaria|Paper Mario: La Puerta Milenaria]] y [[Sonic-2006|Sonic 06]] pertenecen al mismo universo, comparando constantemente el nivel de memes que generó cada serie.
+
+## Momentos y frases icónicas
+
+> [!quote] EricRod — Episodio 1 (*¡Mi Mejor Amigo Murioooo!*)
+> «Ahora mismo para poder jugar a la Play 3 hay una capturadora conectada a otra capturadora, o sea, hay muchísimo dinero conectado entre sí para poder emitir un juego de mierda como el Sonic 06.»
+
+> [!quote] RanguGamer — Episodio 1 (*¡Mi Mejor Amigo Murioooo!*)
+> «No sé si sabéis de este juego, pero es conocido por los *connoisseurs* como el mejor... exacto, es el mejor juego de Sonic de todos, ¿de acuerdo?»
+
+> [!quote] EricRod y RanguGamer — Finale (*Amor y Odio*)
+> **EricRod:** «O sea, Paper Mario, los personajes dieron de sí y hubo mucha creación de mundo con memes y tal. Pero es que Sonic no ha dejado de dar hasta el último instante.»
+> **RanguGamer:** «Yo cuando propuse que jugásemos esto mientras estábamos con Mario, sabía que nos íbamos a reír. Pero no sabía que nos íbamos a reír tanto.»
 
 ## Véase también
-* [[Paper-Mario-La-Puerta-Milenaria|Paper Mario: La Puerta Milenaria]]
+
 * [[SuperJueves]]
 * [[RanguGamer]]
-* [[EricRod]]
+* [[EricRod|Eric]]
+* [[Paper-Mario-La-Puerta-Milenaria|Paper Mario: La Puerta Milenaria]]
+* [[Sonic]]
+* [[Shadow]]
+* [[Silver]]
+* [[Tails]]
+* [[Blaze]]
+* [[Princesa-Elise|Princesa Elise]]
+* [[Eggman]]
+* [[Mephiles]]
+* [[Its-No-Use|It's No Use]]
+* [[Dildo-Dragon|Dildo Dragón]]
