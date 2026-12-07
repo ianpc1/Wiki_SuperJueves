@@ -1,5 +1,5 @@
 ---
-title: Silver
+title: Silver (Sonic 06)
 tags:
   - personaje
   - heroes

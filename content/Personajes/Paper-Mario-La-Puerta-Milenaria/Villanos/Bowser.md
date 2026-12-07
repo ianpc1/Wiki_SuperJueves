@@ -1,5 +1,5 @@
 ---
-title: Bowser
+title: Bowser (Paper Mario)
 tags:
   - personaje
   - paper-mario

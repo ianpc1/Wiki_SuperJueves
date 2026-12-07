@@ -1,5 +1,5 @@
 ---
-title: Sonic
+title: Sonic (Sonic 06)
 tags:
   - personaje
   - heroes

@@ -1,5 +1,5 @@
 ---
-title: Blaze
+title: Blaze (Sonic 06)
 tags:
   - personaje
   - heroes

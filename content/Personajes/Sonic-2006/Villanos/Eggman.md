@@ -1,5 +1,5 @@
 ---
-title: Eggman
+title: Eggman (Sonic 06)
 tags: [personaje, villanos, sonic-2006, superjueves]
 ---
 > [!info]

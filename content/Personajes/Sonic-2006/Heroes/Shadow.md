@@ -1,5 +1,5 @@
 ---
-title: Shadow
+title: Shadow (Sonic 06)
 tags:
   - personaje
   - heroes

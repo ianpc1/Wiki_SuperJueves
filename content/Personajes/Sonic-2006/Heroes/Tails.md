@@ -1,5 +1,5 @@
 ---
-title: Tails
+title: Tails (Sonic 06)
 tags:
   - personaje
   - heroes

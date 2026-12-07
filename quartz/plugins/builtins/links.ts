@@ -330,6 +330,39 @@ export const Links: QuartzTransformerPlugin<LinksConfig> = (userOpts) => {
                 anchor) as RelativeURL
             }
 
+            const getText = (n: any): string => {
+              if (typeof n?.value === "string") return n.value
+              if (Array.isArray(n?.children)) return n.children.map(getText).join("")
+              return ""
+            }
+            const normalizeHeading = (text: string): string =>
+              text
+                .normalize("NFD")
+                .replace(/[\u0300-\u036f]/g, "")
+                .trim()
+                .toLowerCase()
+
+            const ignoredGraphLinks = new Set<Element>()
+            let inSeeAlsoLevel = 0
+            for (const child of tree.children) {
+              if (child.type !== "element") continue
+              const headingMatch = /^h([1-6])$/.exec(child.tagName)
+              if (headingMatch) {
+                const level = Number(headingMatch[1])
+                if (normalizeHeading(getText(child)) === "vease tambien") {
+                  inSeeAlsoLevel = level
+                  continue
+                } else if (inSeeAlsoLevel > 0 && level <= inSeeAlsoLevel) {
+                  inSeeAlsoLevel = 0
+                }
+              }
+              if (inSeeAlsoLevel > 0) {
+                visit(child, "element", (el: Element) => {
+                  if (el.tagName === "a") ignoredGraphLinks.add(el)
+                })
+              }
+            }
+
             visit(tree, "element", (node: Element) => {
               if (
                 node.tagName === "a" &&
@@ -394,7 +427,9 @@ export const Links: QuartzTransformerPlugin<LinksConfig> = (userOpts) => {
                 if (isInternal) {
                   dest = node.properties.href = resolveLink(dest)
                   const full = canonicalSlug(dest, curSlug)
-                  outgoing.add(simplifySlug(full))
+                  if (!ignoredGraphLinks.has(node)) {
+                    outgoing.add(simplifySlug(full))
+                  }
                   node.properties["data-slug"] = full
 
                   if (opts.disableBrokenWikilinks && linkTargetMissing(ctx.allSlugs, full)) {
